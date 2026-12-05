@@ -29,3 +29,21 @@ Sebagai mahasiswa, saya ingin membuat preorder agar dapat memesan makanan sebelu
 ## 7. Melihat Status Pesanan
 Sebagai mahasiswa, saya ingin melihat status pesanan agar mengetahui perkembangan pesanan saya.
 - Referensi Issue: #11
+# Prioritas User Stories
+
+Prioritas digunakan untuk menentukan tingkat kepentingan setiap fitur dalam pengembangan KantinKita.
+
+| No. | User Story | Referensi Issue | Prioritas |
+|---|---|---|---|
+| 1 | Kasir dapat masuk ke sistem | #1 | Tinggi |
+| 2 | Kasir dapat melihat daftar menu | #2 | Tinggi |
+| 3 | Pengguna dapat mencari menu | #3 | Sedang |
+| 4 | Pengguna dapat melihat harga menu | #4 | Tinggi |
+| 5 | Kasir dapat mencatat transaksi | #5 | Tinggi |
+| 6 | Mahasiswa dapat membuat preorder | #9 | Tinggi |
+| 7 | Mahasiswa dapat melihat status pesanan | #11 | Sedang |
+
+## Alasan Penentuan Prioritas
+
+- **Prioritas Tinggi:** Fitur utama yang dibutuhkan agar proses pemesanan dan transaksi dapat berjalan.
+- **Prioritas Sedang:** Fitur pendukung yang membantu meningkatkan kemudahan penggunaan sistem.
