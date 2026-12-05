@@ -16,3 +16,10 @@
 ## Batasan Proyek
 
 KantinKita berfokus pada pengelolaan transaksi dan pemesanan di lingkungan kantin kampus. Pengembangan dilakukan sesuai kebutuhan mahasiswa, kasir, pemilik stan, dan pengelola kantin.
+## Alasan Fitur yang Tidak Termasuk dalam Proyek
+
+### 1. Layanan Pengantaran Makanan
+Fitur pengantaran tidak dimasukkan karena KantinKita berfokus pada pemesanan dan pengambilan makanan secara langsung di kantin kampus. Pengembangan layanan pengantaran juga membutuhkan pengelolaan kurir dan biaya operasional tambahan.
+
+### 2. Integrasi Pembayaran Otomatis
+Integrasi pembayaran melalui mobile banking atau dompet digital belum menjadi fokus utama proyek. Pencatatan metode pembayaran oleh kasir sudah cukup untuk mendukung ruang lingkup awal sistem.
