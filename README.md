@@ -32,3 +32,45 @@ KantinKita memiliki beberapa jenis pengguna, yaitu:
 1. **Kasir:** Bertugas mencatat transaksi, mengelola pesanan, dan memperbarui status pesanan.
 2. **Mahasiswa:** Dapat melihat menu, melakukan preorder, memilih waktu pengambilan, dan melihat status pesanan.
 3. **Pemilik Stan:** Bertugas mengelola daftar menu dan memperbarui keters
+
+## Cara Menggunakan Repository
+
+### 1. Clone Repository
+Jalankan perintah berikut pada terminal:
+
+```bash
+git clone https://github.com/sitisadiana-cell/uts-kantinkita--24312118.git
+```
+
+### 2. Masuk ke Folder Proyek
+
+```bash
+cd uts-kantinkita--24312118
+```
+
+### 3. Membuka Proyek
+Buka folder repository menggunakan Visual Studio Code:
+
+```bash
+code .
+```
+
+### 4. Melihat Dokumentasi
+Buka folder `docs` untuk melihat dokumentasi proyek, meliputi:
+- Visi produk.
+- Ruang lingkup proyek.
+- Profil pengguna.
+- Kebutuhan fungsional.
+- Kebutuhan nonfungsional.
+- User stories.
+- Acceptance criteria.
+
+### 5. Melihat Riwayat Perubahan
+Gunakan perintah berikut untuk melihat riwayat commit:
+
+```bash
+git log --oneline
+```
+
+## Catatan
+Repository ini digunakan untuk dokumentasi dan pengelolaan kebutuhan proyek KantinKita dalam tugas UTS Proyek Perangkat Lunak.
